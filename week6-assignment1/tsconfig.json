@@ -1,0 +1,34 @@
+{
+  "compilerOptions": {
+    "target": "ES2021",
+    "module": "commonjs",
+    "lib": ["ES2021"],
+    "outDir": "./dist",
+    "rootDir": "./src",
+
+    /* TypeORM decorators need both of these. emitDecoratorMetadata is what
+       lets TypeORM read a property's TypeScript type at runtime, which is how
+       @Column() can infer a column type without being told one. */
+    "experimentalDecorators": true,
+    "emitDecoratorMetadata": true,
+
+    /* The brief requires strict mode with no `any`. strictNullChecks is the
+       one that makes a nullable relation show up as `User | null` in the type,
+       which is the whole point of modelling nullability in the entity. */
+    "strict": true,
+    "strictNullChecks": true,
+    "noImplicitAny": true,
+    "noImplicitOverride": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "resolveJsonModule": true,
+    "declaration": false,
+    "sourceMap": true
+  },
+  "include": ["src/**/*.ts"],
+  "exclude": ["node_modules", "dist"]
+}
