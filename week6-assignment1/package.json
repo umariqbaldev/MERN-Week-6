@@ -1,0 +1,26 @@
+{
+  "name": "cmit-week6-task-management",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CMIT Internship Program - Week 6, Assignment 1: the Week-5 Task Management schema rebuilt as TypeORM entities and a generated migration",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "typeorm": "typeorm-ts-node-commonjs -d src/data-source.ts",
+    "migration:generate": "typeorm-ts-node-commonjs -d src/data-source.ts migration:generate",
+    "migration:run": "npm run typeorm -- migration:run",
+    "migration:revert": "npm run typeorm -- migration:revert",
+    "migration:show": "npm run typeorm -- migration:show",
+    "schema:log": "npm run typeorm -- schema:log"
+  },
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "pg": "^8.16.3",
+    "reflect-metadata": "^0.2.2",
+    "typeorm": "^1.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}

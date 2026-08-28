@@ -1,0 +1,7 @@
+# Never commit real credentials. .env.example is committed instead.
+.env
+.env.local
+
+node_modules/
+dist/
+*.log
